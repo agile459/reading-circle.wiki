@@ -14,7 +14,7 @@ Code用のリポジトリと違って、Wikiのリソースをfork/PRする機�
 1. 手元にクローンします。  
 `$ git clone https://github.com/(your account)/reading-circle.git`
 1. オリジナルのリポジトリをローカルのリポジトリ（フォークしてクローンしたもの）に追加します。  
-`git remote add upstream git@github.com:agile459/reading-circle.git`
+`git remote add upstream git@github.com:agile459/reading-circle.git`  
 これで、オリジナルのリポジトリに更新があった場合、ローカルのリポジトリで通知を受けることができます。  
 1. オリジナルの更新をfork/cloneしたローカルリポジトリに反映  
 `git fetch upstream`  
