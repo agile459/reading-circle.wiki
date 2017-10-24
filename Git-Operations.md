@@ -8,7 +8,7 @@ Code用のリポジトリと違って、Wikiのリソースをfork/PRする機�
 `$ git clone https://github.com/agile459/reading-circle.wiki.git`  
 これでできます。  
 
-## コード用リポジトリのfork/PR
+## コード用リポジトリのfork/clone
 1. githubページの右上のforkボタンをクリックして自分のgithubアカウントにフォークします。
 1. 自分のgithubアカウントで、フォークしたリポジトリのページを開きます。
 1. 手元にクローンします。  
