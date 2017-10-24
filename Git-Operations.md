@@ -29,3 +29,9 @@ Code用のリポジトリと違って、Wikiのリソースをfork/PRする機�
 githubのページで `New pull request` ボタンをクリック
 1. オリジナルのリポジトリでマージ
 PRを受け取ったら、内容を確認して適宜マージします。
+
+## forkしないPR
+reading-circleのような軽量リポジトリの場合、  
+例えば、ブラウザからREADME.mdを直接編集して、
+編集エリアの下にある `Commit changes` をクリックすると、  
+ここで new branch を作ってPRを送ることができます。
