@@ -16,3 +16,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第三回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-3rd-20171115)
   * ４章フィードバック〜5章相互利益まで
+
+[エクストリームプログラミング読書会 第四回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-4th-20171129)
+  * 5章 自己相似性〜流れ まで
