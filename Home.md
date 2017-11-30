@@ -15,7 +15,7 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
   * 進捗：2章〜４章 シンプリシティ まで
 
 [エクストリームプログラミング読書会 第三回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-3rd-20171115)
-  * 進捗：４章 フィードバック〜5章 相互利益 まで
+  * 進捗：4章 フィードバック〜5章 相互利益 まで
 
 [エクストリームプログラミング読書会 第四回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-4th-20171129)
   * 進捗：5章 自己相似性〜流れ まで
