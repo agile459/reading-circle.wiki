@@ -19,3 +19,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第四回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-4th-20171129)
   * 進捗：5章 自己相似性〜流れ まで
+
+[エクストリームプログラミング読書会 第五回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-4th-20171213)
+  * 進捗：5章 機会〜責任の引き受け まで
