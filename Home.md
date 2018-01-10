@@ -26,3 +26,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第五回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-5th-20171213)
   * 進捗：5章 機会〜責任の引き受け まで
+
+[エクストリームプログラミング読書会 第六回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-6th-20180110)
+  * 進捗：5章 結論〜7章 いきいきとした仕事 まで
