@@ -29,3 +29,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第六回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-6th-20180110)
   * 進捗：5章 結論〜7章 いきいきとした仕事 まで
+
+[エクストリームプログラミング読書会 第七回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-7th-20180124)
+  * 進捗：7章 ペアプログラミング〜7章 １０分ビルド まで
