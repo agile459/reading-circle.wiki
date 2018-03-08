@@ -36,3 +36,8 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 [エクストリームプログラミング読書会 第八回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-8th-20180207)
   * 進捗：7章 継続的インテグレーション〜8章 始めてみよう まで
 
+[エクストリームプログラミング読書会 第九回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-9th-20180221)
+  * 進捗：9章 本物の顧客参加〜9章 コードとテスト まで
+
+[エクストリームプログラミング読書会 第十回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-10th-20180307)
+  * 進捗：9章 単一のコードベース〜10章 XPチーム全体 まで
