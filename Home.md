@@ -44,3 +44,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第１１回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-11th-20180328)
   * 進捗：10章 テスター〜10章 プロダクトマネージャー まで
+
+[エクストリームプログラミング読書会 第１2回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-12th-20180411)
+  * 進捗：10章 経営幹部〜11章 制約理論 まで
