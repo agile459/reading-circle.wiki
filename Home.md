@@ -47,3 +47,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第12回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-12th-20180411)
   * 進捗：10章 経営幹部〜11章 制約理論 まで
+
+[エクストリームプログラミング読書会 第13回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-13th-20180425)
+  * 進捗：12章 計画：スコープの管理〜13章 テスト：早めに、こまめに、自動化 まで
