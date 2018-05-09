@@ -50,3 +50,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第13回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-13th-20180425)
   * 進捗：12章 計画：スコープの管理〜13章 テスト：早めに、こまめに、自動化 まで
+
+[エクストリームプログラミング読書会 第14回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-14th-20180509)
+  * 進捗：14章 設計：時間の重要性〜15章 組織の規模 まで
