@@ -42,7 +42,7 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 [エクストリームプログラミング読書会 第十回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-10th-20180307)
   * 進捗：9章 単一のコードベース〜10章 XPチーム全体 まで
 
-[エクストリームプログラミング読書会 第１１回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-11th-20180328)
+[エクストリームプログラミング読書会 第11回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-11th-20180328)
   * 進捗：10章 テスター〜10章 プロダクトマネージャー まで
 
 [エクストリームプログラミング読書会 第12回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-12th-20180411)
