@@ -53,3 +53,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第14回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-14th-20180509)
   * 進捗：14章 設計：時間の重要性〜15章 組織の規模 まで
+
+[エクストリームプログラミング読書会 第15回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-15th-20180523)
+  * 進捗：15章 期間〜17章 はじまりの物語 まで
