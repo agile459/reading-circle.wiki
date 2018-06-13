@@ -56,3 +56,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第15回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-15th-20180523)
   * 進捗：15章 期間〜17章 はじまりの物語 まで
+
+[エクストリームプログラミング読書会 第16回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-16th-20180613)
+  * 進捗：18章 テイラー主義とソフトウェア〜20章 XPの適用 まで
