@@ -62,3 +62,6 @@ Agile459において、読書会を通じて、メンバー間のアジャイル
 
 [エクストリームプログラミング読書会 第17回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-17th-20180704)
   * 進捗：21章 エクストリームの純度〜25章 結論 まで
+
+[エクストリームプログラミング読書会 第18回](https://github.com/agile459/reading-circle/wiki/XP2ndBook-18th-20181023)
+  * Agile459読書会 ふりかえり（エクストリームプログラミング)
